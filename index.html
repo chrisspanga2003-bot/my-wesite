@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christian Website</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(to right,#000,#1a1a1a);
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:15px;
+    background:#0b0b0b;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:8px 12px;
+}
+
+nav a:hover{
+    background:#222;
+    border-radius:5px;
+}
+
+.container{
+    text-align:center;
+    padding-top:120px;
+}
+
+h1{
+    font-size:42px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    background:orange;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:red;
+    transform:scale(1.05);
+}
+
+footer{
+    position:fixed;
+    bottom:10px;
+    width:100%;
+    text-align:center;
+    color:gray;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <h1>Welcome Christian 🔥</h1>
+    <p>I am building my first professional website.</p>
+
+    <!-- Button goes directly to About -->
+    <button onclick="goToAbout()">Click Me</button>
+</div>
+
+<footer>
+© 2026 Christian Panga | Future Web Developer 🚀
+</footer>
+
+<script>
+function goToAbout(){
+    window.location.href = "about.html";
+}
+</script>
+
+</body>
+</html>
